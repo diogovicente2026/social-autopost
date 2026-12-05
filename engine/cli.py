@@ -2,6 +2,7 @@
   python -m engine.cli validate [--client vyntec]
   python -m engine.cli publish [--client vyntec] [--dry-run] [--now 2026-12-05T19:00]
   python -m engine.cli refresh-token --client vyntec
+  python -m engine.cli metrics --client vyntec
 """
 import argparse
 import datetime as dt
@@ -125,6 +126,24 @@ def cmd_check(args):
         return 1
 
 
+def cmd_metrics(args):
+    """Coleta as métricas do Instagram e grava clients/<cliente>/metricas.json (só leitura, nenhum segredo)."""
+    from . import metrics
+    cfg = load_config(args.client)
+    token = os.environ.get(cfg["token_env"])
+    if not token:
+        print(f"Falta o segredo {cfg['token_env']} no GitHub.")
+        return 1
+    client = InstagramClient(cfg["instagram_user_id"], token, cfg["graph_version"], host=cfg.get("api_host"))
+    data = metrics.collect(client)
+    with open(os.path.join(CLIENTS, args.client, "metricas.json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    print(f"{len(data['posts'])} posts, {len(data['dias'])} dias de alcance, {len(data['avisos'])} aviso(s).")
+    for a in data["avisos"]:
+        print("  aviso:", a)
+    return 0
+
+
 def cmd_refresh(args):
     cfg = load_config(args.client)
     token = os.environ[cfg["token_env"]]
@@ -146,8 +165,9 @@ def main(argv=None):
     pu = sub.add_parser("publish"); pu.add_argument("--client"); pu.add_argument("--dry-run", action="store_true"); pu.add_argument("--now")
     r = sub.add_parser("refresh-token"); r.add_argument("--client", required=True)
     c = sub.add_parser("check"); c.add_argument("--client", required=True)
+    m = sub.add_parser("metrics"); m.add_argument("--client", required=True)
     args = p.parse_args(argv)
-    return {"validate": cmd_validate, "publish": cmd_publish, "refresh-token": cmd_refresh, "check": cmd_check}[args.cmd](args)
+    return {"validate": cmd_validate, "publish": cmd_publish, "refresh-token": cmd_refresh, "check": cmd_check, "metrics": cmd_metrics}[args.cmd](args)
 
 
 if __name__ == "__main__":
