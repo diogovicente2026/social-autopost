@@ -73,12 +73,20 @@ def cmd_publish(args):
                 print(f"[{slug}] post {r['id']} bloqueado: {r['erro']}")
                 failed = True
                 continue
-            url = cfg["image_base_url"] + quote(r["imagem"])
+            tipo = queue.tipo_of(r)
+            urls = [cfg["image_base_url"] + quote(n) for n in queue.media_names(r)]
             if args.dry_run:
-                print(f"[{slug}] (simulação) postaria o post {r['id']} com a imagem {url}")
+                print(f"[{slug}] (simulação) postaria o post {r['id']} ({tipo}) com {', '.join(urls)}")
                 continue
             try:
-                r["post_id"] = client.post_image(url, r["legenda"])
+                if tipo == "carrossel":
+                    r["post_id"] = client.post_carousel(urls, r["legenda"])
+                elif tipo == "stories":
+                    r["post_id"] = client.post_story(urls[0])
+                elif tipo == "reels":
+                    r["post_id"] = client.post_reel(urls[0], r["legenda"])
+                else:
+                    r["post_id"] = client.post_image(urls[0], r["legenda"])
                 r["status"], r["erro"] = "Postado", ""
                 print(f"[{slug}] post {r['id']} publicado ({r['post_id']})")
             except InstagramError as e:

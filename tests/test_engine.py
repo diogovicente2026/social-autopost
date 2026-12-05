@@ -67,6 +67,8 @@ class FakeSession:
 
     def post(self, url, **kw):
         self.calls.append(("POST", url))
+        self.sent = getattr(self, "sent", [])
+        self.sent.append(kw.get("data"))
         return FakeResp({"id": "CONT1"} if url.endswith("/media") else {"id": "MEDIA9"})
 
     def get(self, url, **kw):
@@ -85,6 +87,49 @@ class ClientTests(unittest.TestCase):
         c = InstagramClient("123", "tok", session=FakeSession(["ERROR"]), sleep=lambda x: None)
         with self.assertRaises(InstagramError):
             c.post_image("https://x/a.jpg", "oi")
+
+
+class FormatTests(unittest.TestCase):
+    def test_carousel_creates_children_then_parent(self):
+        s = FakeSession(["FINISHED"] * 4)
+        c = InstagramClient("123", "tok", session=s, sleep=lambda x: None)
+        self.assertEqual(c.post_carousel(["https://x/1.jpg", "https://x/2.jpg", "https://x/3.jpg"], "legenda"), "MEDIA9")
+        kinds = [d.get("media_type") or ("item" if d.get("is_carousel_item") else "publish") for d in s.sent]
+        self.assertEqual(kinds, ["item", "item", "item", "CAROUSEL", "publish"])
+        self.assertEqual(s.sent[3]["children"], "CONT1,CONT1,CONT1")
+        self.assertEqual(s.sent[3]["caption"], "legenda")
+
+    def test_carousel_needs_2_to_10(self):
+        c = InstagramClient("123", "tok", session=FakeSession([]), sleep=lambda x: None)
+        with self.assertRaises(InstagramError):
+            c.post_carousel(["https://x/1.jpg"], "x")
+
+    def test_story_has_no_caption(self):
+        s = FakeSession(["FINISHED"])
+        c = InstagramClient("123", "tok", session=s, sleep=lambda x: None)
+        c.post_story("https://x/s.jpg")
+        self.assertEqual(s.sent[0]["media_type"], "STORIES")
+        self.assertNotIn("caption", s.sent[0])
+
+    def test_reel_uses_video_and_shares_to_feed(self):
+        s = FakeSession(["IN_PROGRESS", "FINISHED"])
+        c = InstagramClient("123", "tok", session=s, sleep=lambda x: None)
+        c.post_reel("https://x/r.mp4", "oi")
+        self.assertEqual(s.sent[0]["media_type"], "REELS")
+        self.assertEqual(s.sent[0]["video_url"], "https://x/r.mp4")
+        self.assertEqual(s.sent[0]["share_to_feed"], "true")
+
+    def test_validation_per_format(self):
+        with tempfile.TemporaryDirectory() as d:
+            for n in ("a.jpg", "b.jpg", "r.mp4"):
+                open(os.path.join(d, n), "wb").write(b"x")
+            self.assertEqual(queue.validate(row(tipo="carrossel", imagem="a.jpg|b.jpg"), d), [])
+            self.assertTrue(queue.validate(row(tipo="carrossel", imagem="a.jpg"), d))
+            self.assertEqual(queue.validate(row(tipo="stories", imagem="a.jpg", legenda=""), d), [])
+            self.assertEqual(queue.validate(row(tipo="reels", imagem="r.mp4"), d), [])
+            self.assertTrue(queue.validate(row(tipo="reels", imagem="a.jpg"), d))
+            self.assertTrue(queue.validate(row(tipo="foo"), d))
+            self.assertTrue(queue.validate(row(tipo="feed", imagem="a.jpg|b.jpg"), d))
 
 
 if __name__ == "__main__":

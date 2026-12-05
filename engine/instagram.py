@@ -73,6 +73,44 @@ class InstagramClient:
         )
         return self._parse(r)["id"]
 
+    def _create(self, fields):
+        r = self.http.post(
+            self._url(f"{self.user_id}/media"),
+            headers=self._headers(),
+            data=fields,
+            timeout=60,
+        )
+        return self._parse(r)["id"]
+
+    def post_carousel(self, image_urls, caption):
+        """Carrossel de 2 a 10 imagens."""
+        if not 2 <= len(image_urls) <= 10:
+            raise InstagramError("carrossel precisa de 2 a 10 imagens")
+        children = []
+        for u in image_urls:
+            cid = self._create({"image_url": u, "is_carousel_item": "true"})
+            self.wait_ready(cid)
+            children.append(cid)
+        parent = self._create({"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption})
+        self.wait_ready(parent)
+        return self.publish(parent)
+
+    def post_story(self, image_url):
+        """Story com imagem (o Instagram não aceita legenda em story pela API)."""
+        cid = self._create({"image_url": image_url, "media_type": "STORIES"})
+        self.wait_ready(cid)
+        return self.publish(cid)
+
+    def post_reel(self, video_url, caption, share_to_feed=True):
+        cid = self._create({
+            "media_type": "REELS",
+            "video_url": video_url,
+            "caption": caption,
+            "share_to_feed": "true" if share_to_feed else "false",
+        })
+        self.wait_ready(cid, timeout=600, interval=10)
+        return self.publish(cid)
+
     def post_image(self, image_url, caption):
         container = self.create_image_container(image_url, caption)
         self.wait_ready(container)

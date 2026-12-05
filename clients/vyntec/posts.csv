@@ -1,5 +1,5 @@
-id,data,hora,imagem,legenda,status,post_id,erro
-1,2026-12-05,19:00,post-01-como-comprar.jpg,"Comprar iPhone pela internet sem insegurança é possível.
+id,data,hora,tipo,imagem,legenda,status,post_id,erro
+1,2026-12-05,19:00,feed,post-01-como-comprar.jpg,"Comprar iPhone pela internet sem insegurança é possível.
 
 Aqui é simples:
 1. Você chama no WhatsApp
@@ -12,7 +12,7 @@ Entrega em mãos em Jandira, Itapevi, Barueri, Osasco, Carapicuíba e região.
 Chama no WhatsApp pelo link da bio.
 
 #iphone #vyntec #jandira #barueri #osasco",Aprovado,,
-2,2026-12-08,19:00,post-02-troca.jpg,"Quer o iPhone novo sem complicar? Dá para usar o seu atual como parte do pagamento.
+2,2026-12-08,19:00,feed,post-02-troca.jpg,"Quer o iPhone novo sem complicar? Dá para usar o seu atual como parte do pagamento.
 
 Funciona assim:
 1. Você chama no WhatsApp e diz o modelo que quer
@@ -25,7 +25,7 @@ Regras: aparelho não aberto, 100% original e bateria com saúde de 80% ou mais.
 Chama no WhatsApp e faz o seu upgrade.
 
 #iphone #vyntec #jandira #barueri #osasco",Aprovado,,
-3,2026-12-10,19:00,post-03-lacrado-seminovo.jpg,"Lacrado ou seminovo? A escolha certa depende de você.
+3,2026-12-10,19:00,feed,post-03-lacrado-seminovo.jpg,"Lacrado ou seminovo? A escolha certa depende de você.
 
 Lacrado: aparelho novo, na caixa.
 Seminovo: testado e de procedência.
@@ -35,7 +35,7 @@ Os dois são 100% originais, e a gente explica a diferença sem pressa.
 Chama no WhatsApp e tire suas dúvidas.
 
 #iphone #vyntec #jandira #barueri #osasco",Rascunho,,
-4,2026-12-12,19:00,post-04-pagamento.jpg,"Como você pode pagar o seu iPhone?
+4,2026-12-12,19:00,feed,post-04-pagamento.jpg,"Como você pode pagar o seu iPhone?
 
 Cartão em até 18x ou PIX. Não parcelamos no boleto.
 

@@ -34,3 +34,14 @@ python -m engine.cli validate
 python -m engine.cli publish --dry-run --now 2026-12-05T19:10
 python3 -m unittest discover -s tests -t .
 ```
+
+## Formatos de post (coluna `tipo` do posts.csv)
+
+| tipo | arquivo na coluna `imagem` | legenda |
+|---|---|---|
+| `feed` (padrão) | 1 JPEG | obrigatória |
+| `carrossel` | 2 a 10 JPEG separados por `\|` | obrigatória |
+| `stories` | 1 JPEG (ideal 1080x1920) | não é enviada (a API não aceita) |
+| `reels` | 1 vídeo .mp4 (até 90 MB, H.264/AAC, 9:16) | obrigatória |
+
+Todos os arquivos ficam em `clients/<cliente>/media/`.
