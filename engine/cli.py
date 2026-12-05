@@ -138,6 +138,18 @@ def cmd_metrics(args):
     data = metrics.collect(client)
     with open(os.path.join(CLIENTS, args.client, "metricas.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    # histórico diário de seguidores (a API não devolve o passado: a série começa no primeiro dia de coleta)
+    hpath = os.path.join(CLIENTS, args.client, "historico.json")
+    hist = []
+    if os.path.exists(hpath):
+        with open(hpath, encoding="utf-8") as f:
+            hist = json.load(f)
+    hoje = dt.datetime.now(ZoneInfo(cfg["timezone"])).date().isoformat()
+    conta = data.get("conta") or {}
+    if "followers_count" in conta:
+        hist = [h for h in hist if h.get("data") != hoje] + [{"data": hoje, "seguidores": conta["followers_count"], "seguindo": conta.get("follows_count"), "midias": conta.get("media_count")}]
+        with open(hpath, "w", encoding="utf-8") as f:
+            json.dump(sorted(hist, key=lambda h: h["data"]), f, ensure_ascii=False, indent=1)
     print(f"{len(data['posts'])} posts, {len(data['dias'])} dias de alcance, {len(data['avisos'])} aviso(s).")
     for a in data["avisos"]:
         print("  aviso:", a)
