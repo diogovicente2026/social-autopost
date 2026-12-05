@@ -13,3 +13,5 @@ Regras: iPhone de costas, aparelho atual em destaque, estilo futurista escuro; t
 - Paleta: azul-marinho #04345C, azul profundo #021A33, preto, cinza claro #E4E4E4, branco e azul vivo #3D9BFF só como destaque pequeno. Nada de roxo, coral, verde ou amarelo.
 - Posts 1 e 2 usam o visual antigo (`_base.css`) e ficam como estão (já aprovados); se o Diogo pedir ajuste neles, refaça com `_marca.css`.
 - Guia completo: doc do Project `claude/guia-de-marca-e-estrategia-vyntec.md`.
+
+- `render_art.py` aceita um 4o argumento com a altura: `python3 design/render_art.py <html> out.png out.jpg 1920` para Stories (1080x1920). Padrao: 1350 (feed e carrossel).
