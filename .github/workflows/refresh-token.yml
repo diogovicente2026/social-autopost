@@ -1,0 +1,24 @@
+name: Renovar token do Instagram
+
+on:
+  # Desligado: o token de usuário do sistema (Meta) não expira. Só rode manualmente se usar token do login do Instagram.
+  workflow_dispatch:
+
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Renovar token da Vyntec
+        env:
+          IG_TOKEN_VYNTEC: ${{ secrets.IG_TOKEN_VYNTEC }}
+        run: python -m engine.cli refresh-token --client vyntec
+      - name: Guardar o novo token, se o valor mudou
+        if: hashFiles('.novo_token') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: gh secret set IG_TOKEN_VYNTEC --body "$(cat .novo_token)" --repo "$GITHUB_REPOSITORY"

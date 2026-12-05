@@ -1,0 +1,47 @@
+name: Publicar posts
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # a cada 30 minutos (horário UTC; o robô converte para o horário do cliente)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Só simular (não posta de verdade)"
+        type: boolean
+        default: true
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Publicar o que está na hora
+        env:
+          # Para cada cliente novo, adicione uma linha com o secret dele.
+          IG_TOKEN_VYNTEC: ${{ secrets.IG_TOKEN_VYNTEC }}
+        run: |
+          FLAG=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then FLAG="--dry-run"; fi
+          python -m engine.cli publish $FLAG
+      - name: Salvar o status dos posts
+        if: always()
+        run: |
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add clients/*/posts.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza status dos posts"
+            git pull --rebase
+            git push
+          fi

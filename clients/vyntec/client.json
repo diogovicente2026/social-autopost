@@ -1,0 +1,8 @@
+{
+  "name": "Vyntec",
+  "instagram_user_id": "17841444828734820",
+  "token_env": "IG_TOKEN_VYNTEC",
+  "timezone": "America/Sao_Paulo",
+  "max_atraso_horas": 6,
+  "image_base_url": "https://raw.githubusercontent.com/diogovicente2026/social-autopost/main/clients/vyntec/media/"
+}

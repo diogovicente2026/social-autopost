@@ -1,0 +1,119 @@
+"""Uso:
+  python -m engine.cli validate [--client vyntec]
+  python -m engine.cli publish [--client vyntec] [--dry-run] [--now 2026-12-05T19:00]
+  python -m engine.cli refresh-token --client vyntec
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+from urllib.parse import quote
+from zoneinfo import ZoneInfo
+
+from . import queue
+from .instagram import InstagramClient, InstagramError
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CLIENTS = os.path.join(ROOT, "clients")
+
+
+def client_slugs(only=None):
+    if only:
+        return [only]
+    return sorted(d for d in os.listdir(CLIENTS) if os.path.isfile(os.path.join(CLIENTS, d, "client.json")))
+
+
+def load_config(slug):
+    with open(os.path.join(CLIENTS, slug, "client.json"), encoding="utf-8") as f:
+        cfg = json.load(f)
+    cfg.setdefault("timezone", "America/Sao_Paulo")
+    cfg.setdefault("max_atraso_horas", 6)
+    cfg.setdefault("graph_version", "v26.0")
+    return cfg
+
+
+def cmd_validate(args):
+    bad = 0
+    for slug in client_slugs(args.client):
+        base = os.path.join(CLIENTS, slug)
+        for row in queue.load(os.path.join(base, "posts.csv")):
+            problems = queue.validate(row, os.path.join(base, "media"))
+            if problems:
+                bad += 1
+                print(f"[{slug}] post {row['id']}: " + "; ".join(problems))
+    print("Tudo certo." if not bad else f"{bad} post(s) com problema.")
+    return 1 if bad else 0
+
+
+def cmd_publish(args):
+    failed = False
+    for slug in client_slugs(args.client):
+        cfg = load_config(slug)
+        base = os.path.join(CLIENTS, slug)
+        csv_path = os.path.join(base, "posts.csv")
+        rows = queue.load(csv_path)
+        tz = cfg["timezone"]
+        now = dt.datetime.fromisoformat(args.now).replace(tzinfo=ZoneInfo(tz)) if args.now else dt.datetime.now(ZoneInfo(tz))
+        due, missed = queue.due_rows(rows, now, tz, cfg["max_atraso_horas"])
+        for r in missed:
+            r["status"], r["erro"] = "Perdido", f"passou mais de {cfg['max_atraso_horas']}h do horário"
+            print(f"[{slug}] post {r['id']} perdido (muito atrasado)")
+        client = None
+        if due and not args.dry_run:
+            token = os.environ.get(cfg["token_env"], "")
+            if not token:
+                print(f"[{slug}] falta a variável {cfg['token_env']} (secret do GitHub)")
+                return 1
+            client = InstagramClient(cfg["instagram_user_id"], token, cfg["graph_version"], host=cfg.get("api_host"))
+        for r in due:
+            problems = queue.validate(r, os.path.join(base, "media"))
+            if problems:
+                r["status"], r["erro"] = "Erro", "; ".join(problems)
+                print(f"[{slug}] post {r['id']} bloqueado: {r['erro']}")
+                failed = True
+                continue
+            url = cfg["image_base_url"] + quote(r["imagem"])
+            if args.dry_run:
+                print(f"[{slug}] (simulação) postaria o post {r['id']} com a imagem {url}")
+                continue
+            try:
+                r["post_id"] = client.post_image(url, r["legenda"])
+                r["status"], r["erro"] = "Postado", ""
+                print(f"[{slug}] post {r['id']} publicado ({r['post_id']})")
+            except InstagramError as e:
+                # Fica como Erro e não tenta de novo sozinho, para nunca postar em duplicidade.
+                r["status"], r["erro"] = "Erro", str(e)[:300]
+                print(f"[{slug}] post {r['id']} falhou: {r['erro']}")
+                failed = True
+        if not args.dry_run:
+            queue.save(csv_path, rows)
+    return 1 if failed else 0
+
+
+def cmd_refresh(args):
+    cfg = load_config(args.client)
+    token = os.environ[cfg["token_env"]]
+    client = InstagramClient(cfg["instagram_user_id"], token, cfg["graph_version"], host=cfg.get("api_host"))
+    new = client.refresh_token()
+    changed = new != token
+    print(f"::add-mask::{new}")
+    print("Token renovado (valor mudou)." if changed else "Token renovado (mesmo valor, validade estendida).")
+    if changed:
+        with open(".novo_token", "w", encoding="utf-8") as f:
+            f.write(new)
+    return 0
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser()
+    sub = p.add_subparsers(dest="cmd", required=True)
+    v = sub.add_parser("validate"); v.add_argument("--client")
+    pu = sub.add_parser("publish"); pu.add_argument("--client"); pu.add_argument("--dry-run", action="store_true"); pu.add_argument("--now")
+    r = sub.add_parser("refresh-token"); r.add_argument("--client", required=True)
+    args = p.parse_args(argv)
+    return {"validate": cmd_validate, "publish": cmd_publish, "refresh-token": cmd_refresh}[args.cmd](args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
