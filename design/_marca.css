@@ -1,0 +1,16 @@
+/* Sistema visual Vyntec (a partir de 05/12/2026): azul-marinho do logo, preto, branco e cinza claro. Um azul vivo só como destaque pequeno. */
+:root{--navy:#04345C;--navy-deep:#021A33;--black:#000;--gray:#E4E4E4;--white:#fff;--accent:#3D9BFF;--mute:#9fb0c3}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;font-family:'Inter Display','Inter',sans-serif;color:#fff;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased;background:linear-gradient(165deg,#05355f 0%,#021a33 48%,#000 100%)}
+.g1{position:absolute;left:-300px;bottom:-340px;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(10,88,160,.75),rgba(10,88,160,0) 65%)}
+.g2{position:absolute;right:-320px;top:-160px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(61,155,255,.30),rgba(61,155,255,0) 65%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px;-webkit-mask-image:radial-gradient(ellipse at 70% 20%,#000 0%,transparent 72%);mask-image:radial-gradient(ellipse at 70% 20%,#000 0%,transparent 72%)}
+.top{position:absolute;left:84px;right:84px;top:68px;display:flex;justify-content:space-between;align-items:center}
+.top img{height:58px;display:block}
+.handle{font-weight:500;font-size:26px;color:var(--mute)}
+.eyebrow{position:absolute;left:84px;top:196px;font-weight:600;font-size:24px;letter-spacing:7px;color:var(--accent)}
+h1{position:absolute;left:84px;top:244px;width:640px;font-weight:700;font-size:92px;line-height:1.1;padding-bottom:12px;letter-spacing:-3.4px;background:linear-gradient(180deg,#fff 35%,#9fb6cf 130%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(20px)}
+.foot{position:absolute;left:84px;right:84px;bottom:56px;padding:26px 40px;border-radius:34px;background:var(--gray);color:var(--navy)}
+.foot .a{font-weight:700;font-size:36px;letter-spacing:-1px}
+.foot .b{font-weight:500;font-size:25px;margin-top:8px;color:#4a5f75}
