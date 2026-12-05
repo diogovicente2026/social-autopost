@@ -78,6 +78,16 @@ class InstagramClient:
         self.wait_ready(container)
         return self.publish(container)
 
+    def whoami(self):
+        """Consulta o nome da conta (não publica nada). Serve para testar token e ID."""
+        r = self.http.get(
+            self._url(self.user_id),
+            headers=self._headers(),
+            params={"fields": "username"},
+            timeout=30,
+        )
+        return self._parse(r).get("username")
+
     def refresh_token(self):
         """Só para tokens do login do Instagram (graph.instagram.com). Token de usuário do sistema não expira."""
         r = self.http.get(

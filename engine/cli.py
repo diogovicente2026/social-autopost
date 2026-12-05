@@ -91,6 +91,21 @@ def cmd_publish(args):
     return 1 if failed else 0
 
 
+def cmd_check(args):
+    cfg = load_config(args.client)
+    token = os.environ.get(cfg["token_env"])
+    if not token:
+        print(f"Falta o segredo {cfg['token_env']} no GitHub.")
+        return 1
+    client = InstagramClient(cfg["instagram_user_id"], token, cfg["graph_version"], host=cfg.get("api_host"))
+    try:
+        print(f"Conexão OK. Conta: @{client.whoami()}")
+        return 0
+    except InstagramError as e:
+        print(f"Falhou: {e}")
+        return 1
+
+
 def cmd_refresh(args):
     cfg = load_config(args.client)
     token = os.environ[cfg["token_env"]]
@@ -111,8 +126,9 @@ def main(argv=None):
     v = sub.add_parser("validate"); v.add_argument("--client")
     pu = sub.add_parser("publish"); pu.add_argument("--client"); pu.add_argument("--dry-run", action="store_true"); pu.add_argument("--now")
     r = sub.add_parser("refresh-token"); r.add_argument("--client", required=True)
+    c = sub.add_parser("check"); c.add_argument("--client", required=True)
     args = p.parse_args(argv)
-    return {"validate": cmd_validate, "publish": cmd_publish, "refresh-token": cmd_refresh}[args.cmd](args)
+    return {"validate": cmd_validate, "publish": cmd_publish, "refresh-token": cmd_refresh, "check": cmd_check}[args.cmd](args)
 
 
 if __name__ == "__main__":
