@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
-          git add clients/*/posts.csv
+          git add clients/*/posts.csv clients/*/status.json
           if ! git diff --cached --quiet; then
             git commit -m "Atualiza status dos posts"
             git pull --rebase

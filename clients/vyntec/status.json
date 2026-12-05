@@ -1,0 +1,37 @@
+{
+ "atualizado_em": "2026-12-05T16:31-03:00",
+ "posts": [
+  {
+   "id": "1",
+   "data": "2026-12-05",
+   "hora": "19:00",
+   "status": "Aprovado",
+   "post_id": "",
+   "erro": ""
+  },
+  {
+   "id": "2",
+   "data": "2026-12-08",
+   "hora": "19:00",
+   "status": "Aprovado",
+   "post_id": "",
+   "erro": ""
+  },
+  {
+   "id": "3",
+   "data": "2026-12-10",
+   "hora": "19:00",
+   "status": "Rascunho",
+   "post_id": "",
+   "erro": ""
+  },
+  {
+   "id": "4",
+   "data": "2026-12-12",
+   "hora": "19:00",
+   "status": "Rascunho",
+   "post_id": "",
+   "erro": ""
+  }
+ ]
+}

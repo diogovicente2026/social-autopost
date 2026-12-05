@@ -46,6 +46,16 @@ def cmd_validate(args):
     return 1 if bad else 0
 
 
+def write_status(base, rows, now):
+    """Resumo público do estado dos posts, lido pela Central (sem nenhum segredo)."""
+    data = {
+        "atualizado_em": now.isoformat(timespec="minutes"),
+        "posts": [{k: r.get(k, "") for k in ("id", "data", "hora", "status", "post_id", "erro")} for r in rows],
+    }
+    with open(os.path.join(base, "status.json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+
+
 def cmd_publish(args):
     failed = False
     for slug in client_slugs(args.client):
@@ -89,13 +99,14 @@ def cmd_publish(args):
                     r["post_id"] = client.post_image(urls[0], r["legenda"])
                 r["status"], r["erro"] = "Postado", ""
                 print(f"[{slug}] post {r['id']} publicado ({r['post_id']})")
-            except InstagramError as e:
+            except Exception as e:  # inclui falha de rede: nunca deixa o post "preso" nem tenta de novo sozinho
                 # Fica como Erro e não tenta de novo sozinho, para nunca postar em duplicidade.
-                r["status"], r["erro"] = "Erro", str(e)[:300]
+                r["status"], r["erro"] = "Erro", f"{type(e).__name__}: {e}"[:300]
                 print(f"[{slug}] post {r['id']} falhou: {r['erro']}")
                 failed = True
         if not args.dry_run:
             queue.save(csv_path, rows)
+            write_status(base, rows, now)
     return 1 if failed else 0
 
 
