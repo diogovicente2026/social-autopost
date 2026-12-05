@@ -1,0 +1,24 @@
+/* Traseira de iPhone ilustrada. Tamanho controlado por --u (1px = 262 de largura). */
+.bk{--u:1px;position:absolute;width:calc(262*var(--u));height:calc(528*var(--u));border-radius:calc(56*var(--u));padding:calc(7*var(--u));
+  background:linear-gradient(145deg,#e7c9cf,#8a4a58 40%,#3b1520 62%,#c98a98);box-shadow:0 calc(40*var(--u)) calc(90*var(--u)) rgba(214,70,110,.38),0 0 0 calc(2*var(--u)) rgba(255,255,255,.08)}
+.bk .b{position:relative;width:100%;height:100%;border-radius:calc(50*var(--u));overflow:hidden;background:linear-gradient(160deg,#9c3b58 0%,#6e2038 46%,#4a1427 100%)}
+.bk .b::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.30) 0%,rgba(255,255,255,0) 36%),radial-gradient(circle at 80% 85%,rgba(255,160,190,.25),transparent 55%)}
+.bk .pl{position:absolute;left:0;right:0;top:0;height:calc(160*var(--u));background:linear-gradient(180deg,#8b3150,#7a2a45);border-bottom:calc(2*var(--u)) solid rgba(255,255,255,.18);border-radius:0 0 calc(34*var(--u)) calc(34*var(--u));box-shadow:0 calc(10*var(--u)) calc(24*var(--u)) rgba(0,0,0,.35);z-index:2}
+.bk .ln{position:absolute;width:calc(66*var(--u));height:calc(66*var(--u));border-radius:50%;background:radial-gradient(circle at 34% 30%,#6f7cff 0,#1b2146 16%,#06070d 46%,#000 100%);border:calc(5*var(--u)) solid #c7bfc4;box-shadow:inset 0 0 0 calc(4*var(--u)) #20141a,0 calc(4*var(--u)) calc(10*var(--u)) rgba(0,0,0,.5)}
+.bk .ln::after{content:"";position:absolute;left:30%;top:24%;width:20%;height:20%;border-radius:50%;background:rgba(255,255,255,.55);filter:blur(calc(1*var(--u)))}
+.bk .l1{left:calc(20*var(--u));top:calc(16*var(--u))}
+.bk .l2{left:calc(20*var(--u));top:calc(84*var(--u))}
+.bk .l3{left:calc(92*var(--u));top:calc(50*var(--u))}
+.bk .fl{position:absolute;width:calc(26*var(--u));height:calc(26*var(--u));border-radius:50%;right:calc(34*var(--u));top:calc(26*var(--u));background:radial-gradient(circle at 40% 35%,#fff7d6,#d8c98a 60%,#8a7d46);border:calc(2*var(--u)) solid #c7bfc4}
+.bk .ld{position:absolute;width:calc(22*var(--u));height:calc(22*var(--u));border-radius:50%;right:calc(36*var(--u));top:calc(92*var(--u));background:radial-gradient(circle,#000 30%,#2a1a22 70%);border:calc(2*var(--u)) solid #c7bfc4}
+.bk .bt{position:absolute;right:calc(-3*var(--u));top:calc(190*var(--u));width:calc(4*var(--u));height:calc(70*var(--u));border-radius:3px;background:#c98a98}
+/* iPhone antigo (módulo quadrado, 3 câmeras) */
+.bk.old{background:linear-gradient(145deg,#cfd6d1,#7c8781 40%,#2b322e 62%,#aab5ae);box-shadow:0 calc(30*var(--u)) calc(70*var(--u)) rgba(0,0,0,.5),0 0 0 calc(2*var(--u)) rgba(255,255,255,.08)}
+.bk.old .b{background:linear-gradient(160deg,#5b6660 0%,#48524d 50%,#323a36 100%)}
+.bk.old .pl{left:calc(14*var(--u));top:calc(14*var(--u));right:auto;width:calc(128*var(--u));height:calc(128*var(--u));border-radius:calc(30*var(--u));background:linear-gradient(145deg,#6a7570,#515b56);border:calc(2*var(--u)) solid rgba(255,255,255,.2)}
+.bk.old .ln{width:calc(48*var(--u));height:calc(48*var(--u));border-width:calc(4*var(--u))}
+.bk.old .l1{left:calc(10*var(--u));top:calc(10*var(--u))}
+.bk.old .l2{left:calc(10*var(--u));top:calc(66*var(--u))}
+.bk.old .l3{left:calc(66*var(--u));top:calc(38*var(--u))}
+.bk.old .fl{width:calc(18*var(--u));height:calc(18*var(--u));right:calc(10*var(--u));top:calc(8*var(--u))}
+.bk.old .ld{display:none}
