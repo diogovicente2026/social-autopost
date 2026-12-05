@@ -1,14 +1,29 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css"></head><body>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css"><style>
+h1{width:912px;font-size:96px;top:244px;letter-spacing:-3.6px}
+.cards{position:absolute;left:84px;right:84px;top:520px;height:500px;display:flex;gap:24px}
+.c{flex:1;border-radius:44px;padding:40px 36px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(20px)}
+.c::before{content:"";position:absolute;inset:0;opacity:.9}
+.c.l::before{background:radial-gradient(circle at 20% 0%,rgba(41,151,255,.55),transparent 62%)}
+.c.r::before{background:radial-gradient(circle at 80% 0%,rgba(191,90,242,.55),transparent 62%)}
+.c>*{position:relative}
+.ic{width:120px;height:120px;border-radius:34px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);margin-bottom:44px}
+.ic svg{width:64px;height:64px}
+.tag{font-weight:600;font-size:22px;letter-spacing:6px;color:#a1a1a6;margin-bottom:14px}
+.big{font-weight:700;font-size:68px;letter-spacing:-2.4px;line-height:1}
+.sub{font-weight:500;font-size:32px;line-height:1.25;margin-top:22px;color:#d2d2d7;letter-spacing:-.6px}
+.vs{position:absolute;left:50%;top:620px;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:#fff;color:#1d1d1f;font-weight:700;font-size:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 40px rgba(0,0,0,.5);z-index:5}
+.pill{position:absolute;left:84px;top:1056px;padding:16px 34px;border-radius:999px;font-weight:600;font-size:30px;background:rgba(48,209,88,.14);border:1px solid rgba(48,209,88,.5);color:#7dffa0}
+.foot{padding:24px 40px}
+</style></head><body>
 <div class="bg1"></div><div class="bg2"></div><div class="bg3"></div><div class="grid"></div>
 <div class="top"><div class="brand">Vyntec</div><div class="handle">@vyntec.br</div></div>
 <div class="eyebrow">LACRADO OU SEMINOVO</div>
 <h1>Qual iPhone combina com você?</h1>
-<div class="phone"><div class="screen"><div class="island"></div><div class="clock">9:41</div></div></div>
-<div class="rows">
-  <div class="row"><div class="num">1</div><div class="txt">Lacrado: aparelho novo, na caixa</div></div>
-  <div class="row"><div class="num">2</div><div class="txt">Seminovo: testado e de procedência</div></div>
-  <div class="row"><div class="num">3</div><div class="txt">Os dois são 100% originais</div></div>
-  <div class="row"><div class="num">4</div><div class="txt">A gente explica a diferença</div></div>
+<div class="cards">
+ <div class="c l"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.5l8.5 4.5v10L12 21.5 3.5 17V7z"/><path d="M3.5 7L12 11.5 20.5 7M12 11.5v10"/></svg></div><div class="tag">LACRADO</div><div class="big">Novo.</div><div class="sub">Aparelho novo, na caixa.</div></div>
+ <div class="c r"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2.5l8 3v6c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><div class="tag">SEMINOVO</div><div class="big">Testado.</div><div class="sub">Testado e de procedência.</div></div>
 </div>
+<div class="vs">VS</div>
+<div class="pill">✓ Os dois são 100% originais</div>
 <div class="foot"><div class="a">Tire suas dúvidas no WhatsApp</div><div class="b">Entrega em mãos em 1 dia útil · Jandira, Osasco e região</div></div>
 </body></html>
