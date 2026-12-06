@@ -1,20 +1,39 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="_marca.css"><style>
-h1{width:912px;font-size:96px;letter-spacing:-3.6px}
-.steps{position:absolute;left:84px;right:84px;top:600px;display:flex;flex-direction:column;gap:22px}
-.s{display:flex;align-items:center;gap:30px;height:132px;padding:0 36px;border-radius:36px}
-.n{width:72px;height:72px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:38px;background:var(--gray);color:var(--navy)}
-.t{font-weight:700;font-size:44px;letter-spacing:-1.4px;line-height:1.1}
-.t span{display:block;font-weight:500;font-size:30px;color:#c3d0de;letter-spacing:-.5px;margin-top:6px}
-.foot{padding:24px 40px}
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#04345C;--deep:#021A33;--gray:#E4E4E4;--accent:#3D9BFF}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Inter Display','Inter',sans-serif;color:var(--deep);-webkit-font-smoothing:antialiased;background:#EAF0F6}
+.blob{position:absolute;right:-260px;top:-260px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(61,155,255,.22),rgba(61,155,255,0) 68%)}
+.top{position:absolute;left:84px;right:84px;top:64px;display:flex;justify-content:space-between;align-items:center}
+.top img{height:56px}.top span{font-weight:500;font-size:26px;color:#5b7088}
+.eyebrow{position:absolute;left:84px;top:168px;font-weight:700;font-size:24px;letter-spacing:6px;color:var(--navy)}
+.chat{position:absolute;left:84px;right:84px;top:214px;display:flex;flex-direction:column;gap:18px}
+.m{max-width:760px;padding:28px 38px;border-radius:44px;font-weight:600;letter-spacing:-.8px;line-height:1.15}
+.c{align-self:flex-start;background:#fff;color:var(--deep);border-bottom-left-radius:12px;box-shadow:0 10px 30px rgba(4,52,92,.10)}
+.v{align-self:flex-end;background:var(--navy);color:#fff;border-bottom-right-radius:12px;box-shadow:0 10px 30px rgba(4,52,92,.25)}
+.hook{font-size:60px;letter-spacing:-2.2px;line-height:1.05;padding:28px 44px}
+.t{font-size:40px}
+.steps{max-width:850px;padding:12px 38px;display:flex;flex-direction:column}
+.s{display:flex;align-items:center;gap:26px;padding:18px 0;font-size:38px;font-weight:600;letter-spacing:-.8px;line-height:1.12}
+.s+.s{border-top:1px solid rgba(255,255,255,.18)}
+.n{flex:none;width:58px;height:58px;border-radius:50%;background:var(--accent);color:var(--deep);font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center}
+.bar{position:absolute;left:84px;right:84px;bottom:64px;height:112px;border-radius:56px;background:#fff;box-shadow:0 14px 40px rgba(4,52,92,.16);display:flex;align-items:center;justify-content:space-between;padding:0 18px 0 46px}
+.bar b{font-size:34px;font-weight:700;letter-spacing:-.8px;color:var(--navy)}
+.bar small{display:block;font-size:27px;font-weight:500;color:#5b7088;letter-spacing:-.3px;margin-top:2px}
+.send{width:80px;height:80px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;color:#fff;font-size:40px;font-weight:700}
 </style></head><body>
-<div class="g1"></div><div class="g2"></div><div class="grid"></div>
-<div class="top"><img src="logo/vyntec-logo-branco.png" alt="Vyntec"><div class="handle">@vyntec.br</div></div>
-<div class="eyebrow">ORIGINAL OU NÃO?</div>
-<h1>3 passos para conferir seu iPhone</h1>
-<div class="steps">
- <div class="s glass"><div class="n">1</div><div class="t">Abra Ajustes > Geral > Sobre<span>Veja modelo e número de série</span></div></div>
- <div class="s glass"><div class="n">2</div><div class="t">Confira o número de série<span>No site de cobertura da Apple</span></div></div>
- <div class="s glass"><div class="n">3</div><div class="t">Compare com a caixa<span>Os dados precisam bater</span></div></div>
+<div class="blob"></div>
+<div class="top"><img src="logo/vyntec-logo-azul.png" alt="Vyntec"><span>@vyntec.br</span></div>
+<div class="eyebrow">CONVERSA RÁPIDA</div>
+<div class="chat">
+ <div class="m c hook">Será que meu iPhone é original?</div>
+ <div class="m v t">Dá pra conferir em 3 passos.</div>
+ <div class="m v steps">
+  <div class="s"><div class="n">1</div>Ajustes › Geral › Sobre</div>
+  <div class="s"><div class="n">2</div>Número de série no site da Apple</div>
+  <div class="s"><div class="n">3</div>Compare com a caixa</div>
+ </div>
+ <div class="m c t">E se eu ficar na dúvida?</div>
+ <div class="m v t">Chama a gente. Olhamos com calma.</div>
 </div>
-<div class="foot"><div class="a">Dúvida? Chama no WhatsApp</div><div class="b">Aparelhos 100% originais, testados e de procedência</div></div>
+<div class="bar"><div><b>Chama no WhatsApp</b><small>(11) 99145-8364</small></div><div class="send">›</div></div>
 </body></html>

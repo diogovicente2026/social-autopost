@@ -1,21 +1,37 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="_marca.css"><style>
-h1{width:912px;font-size:96px;letter-spacing:-3.6px}
-.grid2{position:absolute;left:84px;right:84px;top:560px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.k{height:230px;border-radius:40px;padding:34px 34px;display:flex;flex-direction:column;justify-content:flex-end}
-.k b{font-weight:700;font-size:46px;letter-spacing:-1.6px;line-height:1.05}
-.k span{font-weight:500;font-size:30px;color:#c3d0de;margin-top:8px;letter-spacing:-.5px}
-.ck{width:56px;height:56px;border-radius:50%;background:var(--accent);color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:32px;margin-bottom:auto}
-.foot{padding:24px 40px}
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#04345C;--deep:#021A33;--gray:#E4E4E4;--accent:#3D9BFF}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Inter Display','Inter',sans-serif;color:var(--deep);-webkit-font-smoothing:antialiased;background:var(--gray)}
+.disc{position:absolute;right:-270px;top:330px;width:820px;height:820px;border-radius:50%;background:var(--navy)}
+.ring{position:absolute;right:-190px;top:410px;width:660px;height:660px;border-radius:50%;border:3px dashed rgba(255,255,255,.35)}
+.top{position:absolute;left:84px;right:84px;top:64px;display:flex;justify-content:space-between;align-items:center}
+.top img{height:56px}.top span{font-weight:500;font-size:26px;color:#5b7088}
+.eyebrow{position:absolute;left:84px;top:168px;font-weight:700;font-size:24px;letter-spacing:6px;color:var(--navy)}
+h1{position:absolute;left:84px;top:212px;width:760px;font-weight:800;font-size:84px;line-height:1.02;letter-spacing:-3.4px;color:var(--deep)}
+.phone{position:absolute;right:50px;top:360px;height:900px;transform:rotate(7deg);filter:drop-shadow(-20px 30px 40px rgba(0,0,0,.45))}
+.list{position:absolute;left:84px;top:600px;display:flex;flex-direction:column;gap:26px}
+.it{display:flex;align-items:center;gap:20px}
+.ck{flex:none;width:64px;height:64px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.it b{font-size:42px;font-weight:700;letter-spacing:-1.2px;color:var(--deep)}
+.it span{display:block;font-size:27px;font-weight:500;color:#4a5f75;letter-spacing:-.4px;margin-top:2px}
+.stamp{position:absolute;left:600px;top:1010px;width:250px;height:250px;border-radius:50%;background:var(--accent);color:var(--deep);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-12deg);border:8px solid #fff;box-shadow:0 14px 34px rgba(2,26,51,.35);text-align:center}
+.stamp b{font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1}
+.stamp small{font-size:23px;font-weight:700;letter-spacing:3px;margin-top:6px}
+.sign{position:absolute;left:84px;bottom:64px;width:520px}
+.sign b{display:block;font-size:34px;font-weight:700;letter-spacing:-.8px;color:var(--navy);line-height:1.12}
+.sign span{display:block;margin-top:10px;font-size:28px;font-weight:500;color:#4a5f75;letter-spacing:-.4px}
 </style></head><body>
-<div class="g1"></div><div class="g2"></div><div class="grid"></div>
-<div class="top"><img src="logo/vyntec-logo-branco.png" alt="Vyntec"><div class="handle">@vyntec.br</div></div>
-<div class="eyebrow">BASTIDOR</div>
-<h1>Como a gente confere cada aparelho</h1>
-<div class="grid2">
- <div class="k glass"><div class="ck">✓</div><b>Original</b><span>Peças e procedência</span></div>
- <div class="k glass"><div class="ck">✓</div><b>Bateria</b><span>Saúde conferida</span></div>
- <div class="k glass"><div class="ck">✓</div><b>Funções</b><span>Tela, câmeras, sinal</span></div>
- <div class="k glass"><div class="ck">✓</div><b>Aparelho</b><span>Estado e acabamento</span></div>
+<div class="disc"></div><div class="ring"></div>
+<div class="top"><img src="logo/vyntec-logo-azul.png" alt="Vyntec"><span>@vyntec.br</span></div>
+<div class="eyebrow">POR DENTRO DA VYNTEC</div>
+<h1>Cada aparelho<br>passa pela<br>nossa mão</h1>
+<div class="list">
+ <div class="it"><div class="ck"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Original</b><span>e de procedência</span></div></div>
+ <div class="it"><div class="ck"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Bateria</b><span>saúde conferida</span></div></div>
+ <div class="it"><div class="ck"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Tela e câmeras</b><span>e sinal</span></div></div>
+ <div class="it"><div class="ck"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Acabamento</b><span>sem surpresa</span></div></div>
 </div>
-<div class="foot"><div class="a">Compra com confiança</div><div class="b">Chama no WhatsApp: (11) 99145-8364</div></div>
+<img class="phone" src="novo-18promax-costas.png" alt="">
+<div class="stamp"><b>Conferido</b><small>VYNTEC</small></div>
+<div class="sign"><b>Sem pressa,<br>a gente te mostra tudo.</b><span>WhatsApp (11) 99145-8364</span></div>
 </body></html>
