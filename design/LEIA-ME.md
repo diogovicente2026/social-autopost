@@ -15,3 +15,13 @@ Regras: iPhone de costas, aparelho atual em destaque, estilo futurista escuro; t
 - Guia completo: doc do Project `claude/guia-de-marca-e-estrategia-vyntec.md`.
 
 - `render_art.py` aceita um 4o argumento com a altura: `python3 design/render_art.py <html> out.png out.jpg 1920` para Stories (1080x1920). Padrao: 1350 (feed e carrossel).
+
+## Regra permanente: variedade, humanização e interação (pedido do Diogo em 06/12/2026)
+Vale para toda arte nova e todo ajuste. As cores, o logo e as regras da marca continuam; o que muda de um post para o outro é o layout.
+- Nunca repetir o mesmo esqueleto em posts seguidos (fundo escuro com degradê + título + caixa cinza no rodapé foi o padrão dos posts 1 a 4 e deve ser evitado). Antes de criar, olhe as 3 últimas artes em clients/vyntec/media/ e escolha uma estrutura diferente.
+- Alternar fundos: claro (branco, cinza #E4E4E4 ou azul bem claro), azul-marinho chapado, foto de produto grande, tipografia pura. Não usar sempre o degradê escuro com grade.
+- Estruturas de referência (posts 5 a 7): conversa de WhatsApp com balões (post-05), número gigante em elemento gráfico como a bateria com enquete (post-06), foto inclinada com lista de vistos e selo (post-07). Outras: quiz, mito x verdade, antes e depois, comparativo em colunas, checklist, carrossel com capa de impacto.
+- Humanizar: texto em tom de conversa, perguntas diretas ao cliente, balões, selos, elementos que lembram o dia a dia (chat, bateria, aparelho na mão). Frases curtas, mínimo 28px na arte de 1080.
+- Interagir: sempre que couber, convidar a responder ou salvar (enquete nos comentários, "conta aqui", "salve para consultar"). Nada de prometer o que a loja não dá.
+- Rodapé: não usar sempre a caixa cinza. Variar o fechamento (campo de mensagem, texto simples com ícone, selo, faixa).
+- Conferir sempre o PNG renderizado: nada cortado, sobreposto ou com texto encostando em outro elemento.
