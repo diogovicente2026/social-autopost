@@ -35,3 +35,9 @@ Toda arte nova ou ajuste é feita pelo agente `designer-vyntec` (definição em 
 - Também valem as imagens enviadas na aba Empresa da Central (documento empresa/dados, campo arquivos).
 - Baixe para uma pasta temporária, recorte/ajuste no HTML da arte e salve a versão usada em design/fotos/ (nome com o id do post). Nunca baixe imagens da internet. Não publique foto de cliente sem a autorização dele (a descrição deve dizer).
 - Prefira foto real a recorte genérico sempre que houver uma adequada ao tema.
+
+### Banco de fotos da Central (aba "Fotos") — fonte principal das fotos reais
+- O Diogo sobe as fotos na aba **Fotos** da Central, com tipo e descrição (o que é e o modelo). Cada foto vira um documento na coleção `fotos` do banco da Central (campos: descricao, tipo, url `/_blob/<id>`, assetId, drive = "enviado" ou "pendente", driveId, criado). A própria página também envia a cópia para a pasta do Drive (id acima).
+- Para criar arte: liste a coleção `fotos` (db_list), leia a descrição, escolha a foto adequada ao tema e leia o arquivo com read_asset (pegue o id depois de `/_blob/`). Tipo "Entrega ou cliente (com autorização)" só com a descrição confirmando a autorização. Sem foto adequada, use os recortes de design/.
+- Rotina das 20h, tarefa extra: para cada documento de `fotos` com drive = "pendente", leia o arquivo (read_asset), envie à pasta do Drive com create_file (título "<descrição curta> - <id>.jpg", parentId da pasta, base64Content, disableConversionToGoogleType true) e atualize o documento com db_write (drive "enviado", driveId). Não apague nada no Drive.
+- Fotos enviadas direto no Drive (fora da Central) também valem: leia a descrição pelo get_file_metadata.
