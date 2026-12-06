@@ -41,3 +41,10 @@ Toda arte nova ou ajuste é feita pelo agente `designer-vyntec` (definição em 
 - Para criar arte: liste a coleção `fotos` (db_list), leia a descrição, escolha a foto adequada ao tema e leia o arquivo com read_asset (pegue o id depois de `/_blob/`). Tipo "Entrega ou cliente (com autorização)" só com a descrição confirmando a autorização. Sem foto adequada, use os recortes de design/.
 - Rotina das 20h, tarefa extra: para cada documento de `fotos` com drive = "pendente", leia o arquivo (read_asset), envie à pasta do Drive com create_file (título "<descrição curta> - <id>.jpg", parentId da pasta, base64Content, disableConversionToGoogleType true) e atualize o documento com db_write (drive "enviado", driveId). Não apague nada no Drive.
 - Fotos enviadas direto no Drive (fora da Central) também valem: leia a descrição pelo get_file_metadata.
+
+## Aba Equipe da Central (status dos agentes)
+A Central tem uma aba "Equipe" (escritório em pixel art). Ela lê a coleção `equipe` do banco da Central (slug 82a58696-490c-432b-8afe-16506b4df1de), documentos `sinc`, `dado`, `pauta`, `zap`, `arte`, com `{estado, ultimo, resumo}`.
+- No INÍCIO da rodada das 20h: db_write set `equipe/sinc` {estado:"rodando", ultimo:<agora ISO UTC>, resumo:""}.
+- No FIM: `equipe/sinc` {estado:"ok" (ou "erro" se algo falhou), ultimo:<agora ISO UTC>, resumo:<uma frase curta do que fez>}.
+- Sempre que o agente `designer-vyntec` for usado (ou você mesmo criar/refazer uma arte): `equipe/arte` {estado:"ok", ultimo:<agora ISO UTC>, resumo:<ex. "Arte do post 8 pronta">}.
+- Se não houve nada a fazer, ainda assim registre "ok" com resumo "Nada novo para sincronizar.".
