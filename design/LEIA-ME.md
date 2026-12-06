@@ -25,3 +25,13 @@ Vale para toda arte nova e todo ajuste. As cores, o logo e as regras da marca co
 - Interagir: sempre que couber, convidar a responder ou salvar (enquete nos comentários, "conta aqui", "salve para consultar"). Nada de prometer o que a loja não dá.
 - Rodapé: não usar sempre a caixa cinza. Variar o fechamento (campo de mensagem, texto simples com ícone, selo, faixa).
 - Conferir sempre o PNG renderizado: nada cortado, sobreposto ou com texto encostando em outro elemento.
+
+## Agente de arte (diretor de arte)
+Toda arte nova ou ajuste é feita pelo agente `designer-vyntec` (definição em `.claude/agents/designer-vyntec.md`). Quem estiver criando o post passa o tema, a legenda, o formato e o id, e deixa o agente produzir, revisar e devolver o JPG. Se a sessão não conseguir chamar o agente, siga as instruções desse arquivo como se fosse ele.
+
+## Fotos reais (pasta no Google Drive)
+- Pasta do Diogo no Drive: "Vyntec / Fotos para a Central Vyntec" (id 1q1xO8gW1UH5GuO8ExkXjtqKo0vKvRw-P), conector Google_Drive (search_files com `parentId = '1q1xO8gW1UH5GuO8ExkXjtqKo0vKvRw-P'`, depois download_file_content ou read_file_content).
+- O Diogo escreve na descrição de cada imagem o que é e o modelo. Leia a descrição (get_file_metadata) para escolher a foto certa. Sem descrição, não use a foto.
+- Também valem as imagens enviadas na aba Empresa da Central (documento empresa/dados, campo arquivos).
+- Baixe para uma pasta temporária, recorte/ajuste no HTML da arte e salve a versão usada em design/fotos/ (nome com o id do post). Nunca baixe imagens da internet. Não publique foto de cliente sem a autorização dele (a descrição deve dizer).
+- Prefira foto real a recorte genérico sempre que houver uma adequada ao tema.

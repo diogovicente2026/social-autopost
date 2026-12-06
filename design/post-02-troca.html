@@ -1,23 +1,41 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="_marca.css"><style>
-h1{width:912px;font-size:98px;letter-spacing:-3.6px}
-.sup{position:absolute;left:84px;top:488px;width:912px;font-weight:500;font-size:36px;line-height:1.35;color:#d6e0ea;letter-spacing:-.6px}
-.o,.n{position:absolute}
-.o{left:150px;top:660px;height:380px;transform:rotate(-8deg);opacity:.8;filter:grayscale(.35) drop-shadow(0 30px 40px rgba(0,0,0,.55))}
-.n{right:140px;top:608px;height:458px;transform:rotate(6deg);filter:drop-shadow(0 40px 60px rgba(61,155,255,.40)) drop-shadow(0 0 40px rgba(10,88,160,.5))}
-.arrow{position:absolute;left:478px;top:790px;width:112px;height:112px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 60px rgba(61,155,255,.45)}
-.arrow svg{width:56px;height:56px}
-.tag{position:absolute;top:1100px;font-weight:600;font-size:28px;color:var(--mute);text-align:center;width:360px}
-.foot{padding:24px 40px}.foot .b{font-size:28px}
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#04345C;--deep:#021A33;--gray:#E4E4E4;--accent:#3D9BFF}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Inter Display','Inter',sans-serif;color:var(--deep);-webkit-font-smoothing:antialiased;background:var(--gray)}
+.navy{position:absolute;inset:0;background:linear-gradient(160deg,#05406f,#021A33);clip-path:polygon(58% 0,100% 0,100% 100%,36% 100%)}
+.glow{position:absolute;right:-120px;top:500px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(61,155,255,.35),rgba(61,155,255,0) 65%)}
+.top{position:absolute;left:84px;right:84px;top:64px;display:flex;justify-content:space-between;align-items:center}
+.top img{height:56px}.top span{font-weight:500;font-size:26px;color:#9fb0c3}
+.eyebrow{position:absolute;left:84px;top:168px;font-weight:700;font-size:24px;letter-spacing:6px;color:var(--navy)}
+h1{position:absolute;left:84px;top:212px;width:620px;font-weight:800;font-size:96px;line-height:1.0;letter-spacing:-4px;color:var(--deep)}
+.sub{position:absolute;left:84px;top:520px;width:400px;font-weight:500;font-size:32px;line-height:1.25;letter-spacing:-.7px;color:#34495e}
+.o{position:absolute;left:70px;top:680px;height:470px;transform:rotate(-9deg);filter:grayscale(.3) drop-shadow(0 26px 30px rgba(0,0,0,.35))}
+.n{position:absolute;right:56px;top:560px;height:620px;transform:rotate(7deg);filter:drop-shadow(0 40px 50px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(61,155,255,.35))}
+.tag{position:absolute;font-weight:700;font-size:28px;letter-spacing:-.5px;padding:14px 26px;border-radius:40px}
+.t1{left:150px;top:1100px;background:#fff;color:var(--navy);box-shadow:0 10px 26px rgba(0,0,0,.2);transform:rotate(-4deg)}
+.t2{right:110px;top:1175px;background:var(--accent);color:var(--deep);transform:rotate(3deg);display:none}
+.arrow{position:absolute;left:470px;top:760px;width:130px;height:130px;border-radius:50%;background:#fff;box-shadow:0 18px 40px rgba(2,26,51,.4);display:flex;align-items:center;justify-content:center}
+.pills{position:absolute;left:84px;right:84px;top:1085px;display:flex;gap:12px;justify-content:flex-end}
+.band{position:absolute;left:0;right:0;bottom:0;height:120px;background:var(--deep);display:flex;align-items:center;justify-content:space-between;padding:0 84px;color:#fff}
+.band b{white-space:nowrap;font-size:34px;font-weight:700;letter-spacing:-.8px}
+.band span{white-space:nowrap;font-size:24px;color:#9fb0c3;font-weight:500}
+.cond{position:absolute;right:84px;bottom:150px;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.cond div{background:#fff;color:var(--navy);font-weight:700;font-size:29px;letter-spacing:-.6px;padding:14px 26px;border-radius:40px;box-shadow:0 10px 26px rgba(0,0,0,.25);display:flex;align-items:center;gap:12px}
+.cond svg{flex:none}
 </style></head><body>
-<div class="g1"></div><div class="g2"></div><div class="grid"></div>
-<div class="top"><img src="logo/vyntec-logo-branco.png" alt="Vyntec"><div class="handle">@vyntec.br</div></div>
+<div class="navy"></div><div class="glow"></div>
+<div class="top"><img src="logo/vyntec-logo-azul.png" alt="Vyntec"><span>@vyntec.br</span></div>
 <div class="eyebrow">UPGRADE COM TROCA</div>
-<h1>Seu iPhone vale<br>no próximo.</h1>
-<div class="sup">O aparelho que você já usa entra como parte do pagamento.</div>
+<h1>Seu iPhone vale no próximo.</h1>
+<div class="sub">O aparelho que você já usa entra como parte do pagamento.</div>
 <img class="o" src="antigo-iphone15-costas.png" alt="">
-<div class="arrow glass"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></div>
 <img class="n" src="novo-18promax-costas.png" alt="">
-<div class="tag" style="left:70px">O seu atual</div>
-<div class="tag" style="right:66px">O próximo</div>
-<div class="foot"><div class="a">WhatsApp (11) 99145-8364</div><div class="b">Sujeito a avaliação · regras na legenda</div></div>
+<div class="tag t1">O seu de hoje</div>
+<div class="arrow"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#04345C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></div>
+<div class="cond">
+ <div><svg width="26" height="26" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#04345C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Nunca foi aberto</div>
+ <div><svg width="26" height="26" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#04345C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>100% original</div>
+ <div><svg width="26" height="26" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#04345C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Bateria 80% ou mais</div>
+</div>
+<div class="band"><b>Quer saber se o seu entra?</b><span>(11) 99145-8364 · sujeito a avaliação</span></div>
 </body></html>
