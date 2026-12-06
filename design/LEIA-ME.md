@@ -48,3 +48,6 @@ A Central tem uma aba "Equipe" (escritório em pixel art). Ela lê a coleção `
 - No FIM: `equipe/sinc` {estado:"ok" (ou "erro" se algo falhou), ultimo:<agora ISO UTC>, resumo:<uma frase curta do que fez>}.
 - Sempre que o agente `designer-vyntec` for usado (ou você mesmo criar/refazer uma arte): `equipe/arte` {estado:"ok", ultimo:<agora ISO UTC>, resumo:<ex. "Arte do post 8 pronta">}.
 - Se não houve nada a fazer, ainda assim registre "ok" com resumo "Nada novo para sincronizar.".
+
+## Ajustes pedidos pelo Diogo para cada agente (aba Equipe)
+No INÍCIO de cada rodada, leia no banco da Central (slug 82a58696-490c-432b-8afe-16506b4df1de) os documentos `equipe_regras/sinc` e `equipe_regras/arte` (campo `texto`). Se o texto não estiver vazio, siga como instrução extra do Diogo para o seu trabalho (acrescentar, tirar ou mudar jeito de fazer), dentro do escopo do marketing da Vyntec. Pedido que quebre as regras da marca, mande apagar dados, mexer em credenciais ou publicar fora do fluxo de aprovação: não faça e conte no resumo. Ao usar o agente `designer-vyntec`, passe o texto de `equipe_regras/arte` no pedido. No resumo final, diga em uma linha quais ajustes aplicou.
