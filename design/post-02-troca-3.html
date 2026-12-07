@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#04345C;--deep:#021A33;--gray:#E4E4E4;--accent:#3D9BFF}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Inter Display','Inter',sans-serif;-webkit-font-smoothing:antialiased}
+.a{position:absolute}
+.logo{position:absolute;left:84px;top:64px;height:60px}
+.num{position:absolute;right:84px;top:78px;font-size:30px;font-weight:600;letter-spacing:1px}
+.swipe{position:absolute;right:84px;bottom:62px;display:flex;align-items:center;gap:14px;font-size:30px;font-weight:700}
+
+body{background:var(--gray);color:var(--deep)}
+.num{color:#4a5f75}
+h1{left:84px;top:174px;width:920px;font-size:90px;font-weight:800;letter-spacing:-3.6px}
+.card{top:330px;height:670px;border-radius:44px}
+.in{left:60px;width:370px;background:#fff}
+.out{left:462px;width:558px;background:var(--navy);color:#fff}
+.lb{position:absolute;left:36px;top:34px;font-size:30px;font-weight:800;letter-spacing:5px}
+.ds{position:absolute;left:36px;right:28px;bottom:36px;font-size:40px;font-weight:700;line-height:1.1;letter-spacing:-1.2px}
+.old{left:155px;top:442px;height:370px;filter:drop-shadow(0 18px 22px rgba(2,26,51,.25))}
+.new{left:625px;top:372px;height:476px;transform:rotate(5deg);filter:drop-shadow(-14px 24px 30px rgba(0,0,0,.5))}
+.go{left:392px;top:575px;width:108px;height:108px;border-radius:50%;background:var(--accent);border:8px solid var(--gray);display:flex;align-items:center;justify-content:center}
+.seals{left:60px;right:60px;top:1034px;display:flex;justify-content:space-between}
+.seal{width:300px;height:170px;border-radius:30px;background:var(--deep);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 18px}
+.seal b{font-size:35px;font-weight:700;line-height:1.08;letter-spacing:-.8px}
+.ex{left:84px;bottom:62px;font-size:30px;font-weight:500;color:#4a5f75;line-height:36px}
+
+</style></head><body>
+<img class="logo" src="logo/vyntec-logo-azul.png" alt="Vyntec"><div class="num">3/4</div>
+<h1 class="a">Exemplo de troca</h1>
+<div class="a card in"><div class="lb" style="color:#5b7088">ENTRA</div><div class="ds">Seu iPhone<br>usado</div></div>
+<div class="a card out"><div class="lb">SAI</div><div class="ds">Um iPhone novo<br>lacrado</div></div>
+<img class="a old" src="antigo-iphone15-costas.png" alt="">
+<img class="a new" src="fotos/post-02-18promax-costas.png" alt="">
+<div class="a go"><svg width="52" height="26" viewBox="0 0 44 26"><path d="M2 13h38M29 3l11 10-11 10" fill="none" stroke="#021A33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="a seals"><div class="seal" style="transform:rotate(-2deg)"><svg width="38" height="38" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#3D9BFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Lacrado</b></div><div class="seal" style="transform:rotate(0deg)"><svg width="38" height="38" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#3D9BFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Garantia<br>Apple</b></div><div class="seal" style="transform:rotate(2deg)"><svg width="38" height="38" viewBox="0 0 34 34"><path d="M7 18l7 7 14-15" fill="none" stroke="#3D9BFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Acompanha<br>brindes</b></div></div>
+<div class="a ex">Exemplo ilustrativo.</div>
+<div class="swipe" style="color:#04345C">arrasta <svg width="44" height="26" viewBox="0 0 44 26"><path d="M2 13h38M29 3l11 10-11 10" fill="none" stroke="#04345C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</body></html>
