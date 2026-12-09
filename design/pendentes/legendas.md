@@ -79,3 +79,8 @@ A gravação na página da Central foi negada de novo (modo automático). Os 18 
 - post 11: 36b5ec66ac29423b76a59f1574d917e2
 - post 12: ad7a03d0f16c4c3c80b225d7c923d8d7, 9a9dda637a60482c1d2327f1d91cf5fd, edc68e8fdfab6673b5d5c58f839c8712, 2b68e6e9cdd0193e5916aacdb4db4158
 Falta também: posts 3, 6 e 7 como "agendado" na Central (já estão "Aprovado" no posts.csv).
+
+## Situação em 09/12 (rodada das 20h)
+Gravação na página da Central negada pela terceira vez (modo automático da rotina). Nada mudou no posts.csv.
+Datas sugeridas ao entrar na Central: post 2 (carrossel da troca) em 19/12 19:00, já que 08/12 passou; post 8 (seminovo) em 21/12 19:00,
+com a frase "Estamos em recesso de 20/12 a 03/01 e respondemos a partir de 04/01." depois do WhatsApp na legenda (09/12 já passou).
