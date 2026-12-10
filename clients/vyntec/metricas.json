@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-08T21:28+00:00",
+ "atualizado_em": "2026-12-10T00:13+00:00",
  "conta": {
-  "followers_count": 740,
-  "follows_count": 813,
+  "followers_count": 739,
+  "follows_count": 812,
   "media_count": 55,
   "username": "vyntec.br"
  },
@@ -15,8 +15,8 @@
    "link": "https://www.instagram.com/p/DglUWKumlxM/",
    "curtidas": 2,
    "comentarios": 0,
-   "alcance": 72,
-   "views": 166,
+   "alcance": 77,
+   "views": 176,
    "salvos": 0,
    "compartilhamentos": 0,
    "interacoes": 2
@@ -29,8 +29,8 @@
    "link": "https://www.instagram.com/reel/DeUc4-BIvpf/",
    "curtidas": 11,
    "comentarios": 0,
-   "alcance": 379,
-   "views": 657,
+   "alcance": 380,
+   "views": 661,
    "salvos": 0,
    "compartilhamentos": 1,
    "interacoes": 13
@@ -43,8 +43,8 @@
    "link": "https://www.instagram.com/reel/Dc0zR0eoPRi/",
    "curtidas": 20,
    "comentarios": 1,
-   "alcance": 485,
-   "views": 888,
+   "alcance": 486,
+   "views": 889,
    "salvos": 1,
    "compartilhamentos": 1,
    "interacoes": 25
@@ -85,7 +85,7 @@
    "link": "https://www.instagram.com/reel/DayOvYYIPVD/",
    "curtidas": 53,
    "comentarios": 2,
-   "alcance": 646,
+   "alcance": 647,
    "views": 907,
    "salvos": 0,
    "compartilhamentos": 1,
@@ -99,8 +99,8 @@
    "link": "https://www.instagram.com/reel/DagSGr5oBtI/",
    "curtidas": 11,
    "comentarios": 0,
-   "alcance": 418,
-   "views": 653,
+   "alcance": 419,
+   "views": 654,
    "salvos": 0,
    "compartilhamentos": 1,
    "interacoes": 13
@@ -169,8 +169,8 @@
    "link": "https://www.instagram.com/reel/DYFz-2nIw8t/",
    "curtidas": 79,
    "comentarios": 2,
-   "alcance": 979,
-   "views": 1516,
+   "alcance": 982,
+   "views": 1518,
    "salvos": 4,
    "compartilhamentos": 5,
    "interacoes": 97
@@ -561,7 +561,7 @@
    "link": "https://www.instagram.com/p/Cx1qfiKLkJG/",
    "curtidas": 199,
    "comentarios": 11,
-   "alcance": 224,
+   "alcance": 225,
    "views": 0,
    "salvos": 0,
    "compartilhamentos": 0,
@@ -682,10 +682,6 @@
  ],
  "dias": [
   {
-   "data": "2026-11-09",
-   "alcance": 176
-  },
-  {
    "data": "2026-11-10",
    "alcance": 15
   },
@@ -799,14 +795,18 @@
   },
   {
    "data": "2026-12-08",
-   "alcance": 141
+   "alcance": 185
+  },
+  {
+   "data": "2026-12-09",
+   "alcance": 288
   }
  ],
  "totais_conta": {
-  "profile_views": 144,
+  "profile_views": 154,
   "accounts_engaged": 29,
   "website_clicks": 11,
-  "total_interactions": 53
+  "total_interactions": 54
  },
  "avisos": [
   "reach: Invalid parameter",
