@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-10T00:13+00:00",
+ "atualizado_em": "2026-12-11T02:44+00:00",
  "conta": {
-  "followers_count": 739,
-  "follows_count": 812,
+  "followers_count": 740,
+  "follows_count": 811,
   "media_count": 55,
   "username": "vyntec.br"
  },
@@ -15,8 +15,8 @@
    "link": "https://www.instagram.com/p/DglUWKumlxM/",
    "curtidas": 2,
    "comentarios": 0,
-   "alcance": 77,
-   "views": 176,
+   "alcance": 79,
+   "views": 181,
    "salvos": 0,
    "compartilhamentos": 0,
    "interacoes": 2
@@ -29,8 +29,8 @@
    "link": "https://www.instagram.com/reel/DeUc4-BIvpf/",
    "curtidas": 11,
    "comentarios": 0,
-   "alcance": 380,
-   "views": 661,
+   "alcance": 381,
+   "views": 662,
    "salvos": 0,
    "compartilhamentos": 1,
    "interacoes": 13
@@ -71,7 +71,7 @@
    "link": "https://www.instagram.com/reel/DbEp8dWo-SW/",
    "curtidas": 9,
    "comentarios": 1,
-   "alcance": 556,
+   "alcance": 557,
    "views": 1251,
    "salvos": 3,
    "compartilhamentos": 2,
@@ -85,8 +85,8 @@
    "link": "https://www.instagram.com/reel/DayOvYYIPVD/",
    "curtidas": 53,
    "comentarios": 2,
-   "alcance": 647,
-   "views": 907,
+   "alcance": 649,
+   "views": 908,
    "salvos": 0,
    "compartilhamentos": 1,
    "interacoes": 59
@@ -141,7 +141,7 @@
    "link": "https://www.instagram.com/reel/DZiU9knoAaO/",
    "curtidas": 19,
    "comentarios": 0,
-   "alcance": 522,
+   "alcance": 524,
    "views": 947,
    "salvos": 1,
    "compartilhamentos": 2,
@@ -155,8 +155,8 @@
    "link": "https://www.instagram.com/p/DZSfeejI7yQ/",
    "curtidas": 14,
    "comentarios": 2,
-   "alcance": 357,
-   "views": 839,
+   "alcance": 359,
+   "views": 840,
    "salvos": 2,
    "compartilhamentos": 0,
    "interacoes": 20
@@ -169,8 +169,8 @@
    "link": "https://www.instagram.com/reel/DYFz-2nIw8t/",
    "curtidas": 79,
    "comentarios": 2,
-   "alcance": 982,
-   "views": 1518,
+   "alcance": 983,
+   "views": 1519,
    "salvos": 4,
    "compartilhamentos": 5,
    "interacoes": 97
@@ -183,8 +183,8 @@
    "link": "https://www.instagram.com/p/DYAKC2-CCGG/",
    "curtidas": 7,
    "comentarios": 0,
-   "alcance": 350,
-   "views": 737,
+   "alcance": 352,
+   "views": 738,
    "salvos": 1,
    "compartilhamentos": 2,
    "interacoes": 13
@@ -519,7 +519,7 @@
    "link": "https://www.instagram.com/p/C5rfjUqxflM/",
    "curtidas": 324,
    "comentarios": 24,
-   "alcance": 271,
+   "alcance": 272,
    "views": 0,
    "salvos": 2,
    "compartilhamentos": 0,
@@ -589,7 +589,7 @@
    "link": "https://www.instagram.com/p/CuAeOUXxROJ/",
    "curtidas": 139,
    "comentarios": 11,
-   "alcance": 195,
+   "alcance": 196,
    "views": 0,
    "salvos": 0,
    "compartilhamentos": 0,
@@ -681,10 +681,6 @@
   }
  ],
  "dias": [
-  {
-   "data": "2026-11-10",
-   "alcance": 15
-  },
   {
    "data": "2026-11-11",
    "alcance": 109
@@ -799,14 +795,18 @@
   },
   {
    "data": "2026-12-09",
-   "alcance": 288
+   "alcance": 322
+  },
+  {
+   "data": "2026-12-10",
+   "alcance": 135
   }
  ],
  "totais_conta": {
-  "profile_views": 154,
+  "profile_views": 155,
   "accounts_engaged": 29,
-  "website_clicks": 11,
-  "total_interactions": 54
+  "website_clicks": 13,
+  "total_interactions": 58
  },
  "avisos": [
   "reach: Invalid parameter",
