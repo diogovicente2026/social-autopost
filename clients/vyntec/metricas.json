@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T02:36+00:00",
+ "atualizado_em": "2026-12-13T01:18+00:00",
  "conta": {
   "followers_count": 741,
   "follows_count": 814,
@@ -15,7 +15,7 @@
    "link": "https://www.instagram.com/p/DglUWKumlxM/",
    "curtidas": 3,
    "comentarios": 0,
-   "alcance": 81,
+   "alcance": 82,
    "views": 184,
    "salvos": 0,
    "compartilhamentos": 0,
@@ -519,7 +519,7 @@
    "link": "https://www.instagram.com/p/C5rfjUqxflM/",
    "curtidas": 324,
    "comentarios": 24,
-   "alcance": 272,
+   "alcance": 273,
    "views": 0,
    "salvos": 2,
    "compartilhamentos": 0,
@@ -561,7 +561,7 @@
    "link": "https://www.instagram.com/p/Cx1qfiKLkJG/",
    "curtidas": 199,
    "comentarios": 11,
-   "alcance": 225,
+   "alcance": 226,
    "views": 0,
    "salvos": 0,
    "compartilhamentos": 0,
@@ -682,10 +682,6 @@
  ],
  "dias": [
   {
-   "data": "2026-11-12",
-   "alcance": 7
-  },
-  {
    "data": "2026-11-13",
    "alcance": 3
   },
@@ -799,14 +795,18 @@
   },
   {
    "data": "2026-12-11",
-   "alcance": 105
+   "alcance": 116
+  },
+  {
+   "data": "2026-12-12",
+   "alcance": 62
   }
  ],
  "totais_conta": {
-  "profile_views": 149,
+  "profile_views": 143,
   "accounts_engaged": 32,
-  "website_clicks": 13,
-  "total_interactions": 55
+  "website_clicks": 10,
+  "total_interactions": 58
  },
  "avisos": [
   "reach: Invalid parameter",
