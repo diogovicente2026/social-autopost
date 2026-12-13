@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T15:52-03:00",
+ "atualizado_em": "2026-12-13T04:56-03:00",
  "posts": [
   {
    "id": "1",
@@ -29,9 +29,9 @@
    "id": "4",
    "data": "2026-12-12",
    "hora": "19:00",
-   "status": "Aprovado",
+   "status": "Perdido",
    "post_id": "",
-   "erro": ""
+   "erro": "passou mais de 6h do horário"
   },
   {
    "id": "5",
