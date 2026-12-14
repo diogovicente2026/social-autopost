@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="_marca.css"><style>
+body{background:#04345C}
+.a{position:absolute}
+/* balão-cabeçalho: desce do topo e aponta para quem responde */
+.head{left:0;top:0;width:1080px;height:590px;background:#fff;border-radius:0 0 96px 96px;color:#04345C}
+.tail{left:104px;top:588px;width:92px;height:70px;background:#fff;clip-path:polygon(0 0,100% 0,0 100%)}
+.logo{left:80px;top:60px;height:58px}
+.num{right:80px;top:72px;font-size:30px;font-weight:700;color:#04345C}
+.q{left:76px;right:60px;top:160px;height:390px;color:#04345C;display:flex;align-items:center;font-size:118px;font-weight:800;line-height:1.02;letter-spacing:-4px}
+.lab{right:80px;top:650px;font-size:28px;font-weight:700;letter-spacing:3px;color:#fff}
+.ans{right:80px;top:698px;max-width:850px;padding:34px 46px;background:#E4E4E4;color:#021A33;border-radius:48px 48px 8px 48px;font-size:44px;font-weight:600;line-height:1.22;letter-spacing:-.8px}
+.zone{left:80px;right:80px;top:890px;height:300px;display:flex;flex-direction:column;justify-content:center}
+/* ficha que vai sendo preenchida */
+.prog{left:80px;right:80px;bottom:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.prog div{border-top:10px solid rgba(255,255,255,.22);padding-top:16px;font-size:30px;font-weight:600;color:#c4d3e3}
+.prog .on{border-color:#3D9BFF;color:#fff;font-weight:800}
+.note{font-size:34px;font-weight:600;line-height:1.3;color:#fff}
+</style><style>.chips{display:flex;gap:16px;margin-bottom:46px}.chips span{flex:1;text-align:center;padding:24px 0;border-radius:60px;border:3px solid rgba(255,255,255,.45);font-size:36px;font-weight:700}
+.chips .s{background:#fff;border-color:#fff;color:#04345C}</style></head><body>
+<div class="a head"></div><div class="a tail"></div>
+<img class="a logo" src="logo/vyntec-logo-azul.png" alt="Vyntec"><div class="a num">Pergunta 1 de 4</div>
+<div class="a q"><div>Como você<br>usa o celular?</div></div>
+<div class="a lab">EXEMPLO DE RESPOSTA</div>
+<div class="a ans">“Tiro muita foto e passo<br>o dia no banco e no chat.”</div>
+<div class="a zone"><div class="chips"><span class="s">Fotos</span><span>Vídeos</span><span class="s">Trabalho</span><span>Jogos</span></div>
+<div class="note">E você? Conta nos comentários.</div></div>
+<div class="a prog"><div class="on">Uso</div><div class="">Espaço</div><div class="">Estado</div><div class="">Troca</div></div>
+</body></html>
