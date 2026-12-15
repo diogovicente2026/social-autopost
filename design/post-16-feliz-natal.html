@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#04345C;color:#fff;font-family:'Inter Display','Inter',sans-serif;-webkit-font-smoothing:antialiased;text-align:center}
+.l{position:absolute;left:0;right:0;white-space:nowrap;line-height:1}
+h1 canvas{position:absolute;left:0;top:0}
+.obr{top:861px;font-size:60px;font-weight:500;line-height:1.24;letter-spacing:-1.2px;color:#E4E4E4;white-space:normal}
+.volta{top:1048px;font-size:52px;font-weight:800;letter-spacing:-1.4px;color:#3D9BFF}
+.rec{top:1122px;font-size:30px;font-weight:500;color:#E4E4E4}
+.logo{position:absolute;left:50%;transform:translateX(-50%);bottom:64px;height:64px}
+</style></head><body>
+<h1 aria-label="Feliz Natal"><canvas id="t" width="1080" height="1350"></canvas></h1>
+<script>
+// cada palavra ocupa exatamente a largura util (84px de margem de cada lado)
+document.fonts.load("900 100px 'Inter Display'").then(()=>{
+  const c=document.getElementById('t').getContext('2d');
+  const word=(w,y)=>{
+    const set=n=>{c.font=`900 ${n}px 'Inter Display','Inter',sans-serif`;c.letterSpacing=`${-0.045*n}px`;return c.measureText(w)};
+    let m=set(400);const n=400*912/(m.actualBoundingBoxLeft+m.actualBoundingBoxRight);m=set(n);
+    c.fillStyle='#fff';c.fillText(w,84+m.actualBoundingBoxLeft,y);
+  };
+  word('Feliz',428);word('Natal',770);
+});
+</script>
+<div class="l obr">Obrigado por confiar<br>na Vyntec</div>
+<div class="l volta">Voltamos em 04/01</div>
+<div class="l rec">Recesso de 20/12 a 03/01, sem entregas</div>
+<img class="logo" src="logo/vyntec-logo-branco.png" alt="Vyntec">
+</body></html>
