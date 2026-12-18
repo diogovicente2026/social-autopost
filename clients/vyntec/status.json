@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T18:07-03:00",
+ "atualizado_em": "2026-12-17T21:28-03:00",
  "posts": [
   {
    "id": "1",
@@ -85,8 +85,8 @@
    "id": "11",
    "data": "2026-12-17",
    "hora": "19:00",
-   "status": "Aprovado",
-   "post_id": "",
+   "status": "Postado",
+   "post_id": "18175876162475903",
    "erro": ""
   },
   {
@@ -132,6 +132,14 @@
   {
    "id": "17",
    "data": "2026-12-25",
+   "hora": "19:00",
+   "status": "Rascunho",
+   "post_id": "",
+   "erro": ""
+  },
+  {
+   "id": "18",
+   "data": "2026-12-26",
    "hora": "19:00",
    "status": "Rascunho",
    "post_id": "",
