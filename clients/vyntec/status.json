@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T10:05-03:00",
+ "atualizado_em": "2026-12-19T14:35-03:00",
  "posts": [
   {
    "id": "1",
@@ -13,8 +13,8 @@
    "id": "2",
    "data": "2026-12-19",
    "hora": "12:00",
-   "status": "Aprovado",
-   "post_id": "",
+   "status": "Postado",
+   "post_id": "18000685506054686",
    "erro": ""
   },
   {
