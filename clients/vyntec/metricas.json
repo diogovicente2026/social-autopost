@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-24T16:38+00:00",
+ "atualizado_em": "2026-12-25T16:41+00:00",
  "conta": {
-  "followers_count": 744,
+  "followers_count": 743,
   "follows_count": 815,
   "media_count": 59,
   "username": "vyntec.br"
@@ -29,8 +29,8 @@
    "link": "https://www.instagram.com/p/DhHHf3ZiR-A/",
    "curtidas": 0,
    "comentarios": 0,
-   "alcance": 53,
-   "views": 121,
+   "alcance": 55,
+   "views": 127,
    "salvos": 0,
    "compartilhamentos": 0,
    "interacoes": 0
@@ -43,8 +43,8 @@
    "link": "https://www.instagram.com/p/DhEd8lmjHqf/",
    "curtidas": 1,
    "comentarios": 0,
-   "alcance": 54,
-   "views": 180,
+   "alcance": 56,
+   "views": 184,
    "salvos": 0,
    "compartilhamentos": 0,
    "interacoes": 1
@@ -738,10 +738,6 @@
  ],
  "dias": [
   {
-   "data": "2026-11-25",
-   "alcance": 1
-  },
-  {
    "data": "2026-11-26",
    "alcance": 1
   },
@@ -855,11 +851,15 @@
   },
   {
    "data": "2026-12-24",
-   "alcance": 1
+   "alcance": 6
+  },
+  {
+   "data": "2026-12-25",
+   "alcance": 0
   }
  ],
  "totais_conta": {
-  "profile_views": 134,
+  "profile_views": 131,
   "accounts_engaged": 36,
   "website_clicks": 15,
   "total_interactions": 77
