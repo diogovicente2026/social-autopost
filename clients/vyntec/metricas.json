@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-28T20:10+00:00",
+ "atualizado_em": "2026-12-29T17:24+00:00",
  "conta": {
   "followers_count": 742,
-  "follows_count": 816,
+  "follows_count": 815,
   "media_count": 59,
   "username": "vyntec.br"
  },
@@ -738,10 +738,6 @@
  ],
  "dias": [
   {
-   "data": "2026-11-29",
-   "alcance": 1
-  },
-  {
    "data": "2026-11-30",
    "alcance": 2
   },
@@ -856,10 +852,14 @@
   {
    "data": "2026-12-28",
    "alcance": 0
+  },
+  {
+   "data": "2026-12-29",
+   "alcance": 0
   }
  ],
  "totais_conta": {
-  "profile_views": 132,
+  "profile_views": 131,
   "accounts_engaged": 44,
   "website_clicks": 13,
   "total_interactions": 88
