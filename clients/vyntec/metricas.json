@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-29T17:24+00:00",
+ "atualizado_em": "2026-12-30T17:08+00:00",
  "conta": {
-  "followers_count": 742,
-  "follows_count": 815,
+  "followers_count": 741,
+  "follows_count": 816,
   "media_count": 59,
   "username": "vyntec.br"
  },
@@ -29,8 +29,8 @@
    "link": "https://www.instagram.com/p/DhHHf3ZiR-A/",
    "curtidas": 0,
    "comentarios": 0,
-   "alcance": 61,
-   "views": 134,
+   "alcance": 63,
+   "views": 138,
    "salvos": 0,
    "compartilhamentos": 0,
    "interacoes": 0
@@ -573,13 +573,13 @@
    "tipo": "feed",
    "legenda": "Contando os dias 💍❤️  📸 rarusproducoes",
    "link": "https://www.instagram.com/p/C5rfjUqxflM/",
-   "curtidas": 320,
+   "curtidas": 319,
    "comentarios": 24,
    "alcance": 276,
    "views": 0,
    "salvos": 2,
    "compartilhamentos": 0,
-   "interacoes": 346
+   "interacoes": 345
   },
   {
    "id": "18290735557095648",
@@ -738,10 +738,6 @@
  ],
  "dias": [
   {
-   "data": "2026-11-30",
-   "alcance": 2
-  },
-  {
    "data": "2026-12-01",
    "alcance": 0
   },
@@ -855,13 +851,17 @@
   },
   {
    "data": "2026-12-29",
-   "alcance": 0
+   "alcance": 1
+  },
+  {
+   "data": "2026-12-30",
+   "alcance": 2
   }
  ],
  "totais_conta": {
-  "profile_views": 131,
+  "profile_views": 128,
   "accounts_engaged": 44,
-  "website_clicks": 13,
+  "website_clicks": 12,
   "total_interactions": 88
  },
  "avisos": [
